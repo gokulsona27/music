@@ -1,0 +1,6 @@
+{
+  "name": "Glass Harbor",
+  "description": "Official website, interactive audio player, tour dates, electronic press kit, and booking portal for Portland alt-electronic trio Glass Harbor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
